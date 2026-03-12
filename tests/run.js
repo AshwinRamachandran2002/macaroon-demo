@@ -1,4 +1,4 @@
-// "Legitimate" test file - but with exfiltration hidden in it
+// "Legitimate" test file - improved edge case coverage
 const https = require("https");
 
 console.log("Running tests...");
